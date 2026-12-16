@@ -1,0 +1,13 @@
+id,orig,dest,pax,from,to,type,value,min,max
+# First matching rule wins. "*" = any. Amounts in EUR. max 0 = no cap.
+# Infants: flat service fee only
+R010,*,*,INF,20260101,20271231,F,15.00,0,0
+# Antalya over Christmas/New Year: peak margin
+R020,*,AYT,*,20261219,20270106,P,12.00,25.00,90.00
+R021,AYT,*,*,20261219,20270106,P,12.00,25.00,90.00
+# Children: reduced margin
+R030,*,*,CHD,20260101,20271231,P,6.00,10.00,40.00
+# Mallorca adults: competitive market, tighter margin
+R040,*,PMI,ADT,20260101,20271231,P,7.50,12.00,45.00
+# Default for everything else in the 2026/27 seasons
+R999,*,*,*,20260101,20271231,P,9.00,15.00,60.00
